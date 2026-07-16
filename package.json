@@ -1,0 +1,27 @@
+{
+  "name": "codex-doctor",
+  "version": "0.1.0",
+  "description": "A small diagnostic CLI for Codex setup problems across Windows, WSL, GitHub, npm, sandbox, and CI workflows.",
+  "type": "module",
+  "bin": {
+    "codex-doctor": "bin/codex-doctor.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node ./bin/codex-doctor.js"
+  },
+  "keywords": [
+    "codex",
+    "doctor",
+    "windows",
+    "wsl",
+    "github",
+    "npm",
+    "diagnostics"
+  ],
+  "author": "warren2008-2020-spec",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
